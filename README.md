@@ -55,5 +55,13 @@ or locally with `python3 -m http.server` in this folder and open http://localhos
 Done so far: setup (solo or two-handed, first-game Well, hard mode, quick game) and a full turn —
 optional/forced exhaust, pick a Well card, the three events, challenge attempts with action
 (skill or lantern), up to 2 boosts, dice, reward/penalty icons, refill and passing the turn.
-Not automated yet: skill, challenge and Exhausted card ability text, "special" rewards/penalties,
+
+Skill cards: all 36 abilities work (value changes, no-roll, draws, discards, top-of-deck,
+damage prevention, penalty ignoring, re-rolls, "after this action" effects, and the
+"discard at the start of a turn" / "discard before a roll" cards from hand).
+Choices are made by tapping cards. Boost bonuses count: "+3 vs. Trap" etc. and the
+(+fire)/(+arrow) icons. Seeker powers: Roland's True Friend, Valora's Guardian From Afar,
+and Roland's Purity lantern discard.
+
+Not automated yet: challenge and Exhausted card ability text, "special" rewards/penalties,
 Master ability, and the final gauntlet.

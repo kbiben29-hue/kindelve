@@ -51,6 +51,7 @@ button.small { padding: 4px 10px; font-size: .85rem; }
 
 /* ---------- Game ---------- */
 #game { overflow-y: auto; }
+#game > * { flex-shrink: 0; }
 #topbar { display: flex; align-items: center; justify-content: space-between; padding: 4px 10px; gap: 8px; }
 .health { position: relative; width: 40px; height: 40px; }
 .health img { width: 100%; height: 100%; object-fit: cover; border-radius: 8px; }
@@ -105,3 +106,5 @@ button.small { padding: 4px 10px; font-size: .85rem; }
 .dicerow img { width: 48px; height: 48px; object-fit: contain; border-radius: 8px; }
 .dicerow img.hit { outline: 3px solid #7ee08e; }
 .log { max-width: 420px; text-align: left; font-size: .8rem; color: var(--muted); }
+#overlayInner .cardrow.many .card { width: min(21vw, 110px); }
+#overlayInner .cardrow .card .count { font-size: .7rem; }
