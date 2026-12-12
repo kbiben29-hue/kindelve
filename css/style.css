@@ -108,3 +108,8 @@ button.small { padding: 4px 10px; font-size: .85rem; }
 .log { max-width: 420px; text-align: left; font-size: .8rem; color: var(--muted); }
 #overlayInner .cardrow.many .card { width: min(21vw, 110px); }
 #overlayInner .cardrow .card .count { font-size: .7rem; }
+
+/* ---------- Win screen ---------- */
+#overlayInner.win .wintitle { margin: 0; color: var(--gold); font-size: 2rem; letter-spacing: 2px;
+  text-shadow: 0 0 18px #f2b84b99; }
+#overlayInner.win .card { box-shadow: 0 0 28px #f2b84b88; width: min(60vw, calc((100dvh - 300px) * .716), 340px); }

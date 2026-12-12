@@ -63,5 +63,23 @@ Choices are made by tapping cards. Boost bonuses count: "+3 vs. Trap" etc. and t
 (+fire)/(+arrow) icons. Seeker powers: Roland's True Friend, Valora's Guardian From Afar,
 and Roland's Purity lantern discard.
 
-Not automated yet: challenge and Exhausted card ability text, "special" rewards/penalties,
-Master ability, and the final gauntlet.
+Challenge cards: every Well challenge's text works, including the bold always-on text
+(Guardian, Laboratory, Resonant Stone, Triplets, Failed Experiment, Observer, Seeking Orbs,
+Mental Parasite, Library, The Anomaly, Closing Gateway, Hypnotic Eye…), "enters play" effects
+(Husks, Hungry Chest, Callous' Cipher), "if discarded" effects (Gigant, Crystal Brute, Gravesite)
+and the special rewards/penalties (Cryptic Device, Extraction Room, Exquisite Bloom, The Lifeform,
+Sapience Test). Difficulty shown in the card zoom is the live value.
+
+Exhausted cards: all 6 work. Drained, Life Leeched Away and Looming Doom resolve and shuffle back;
+if they empty Callous before the bottom of the Well, you lose.
+
+Final gauntlet: at the bottom of the Well, Callous flips faceup with the 4 gauntlet cards around
+him. Completing (or discarding) a gauntlet card flips it; its back can make Callous vulnerable to a
+color. Tap Callous to attempt him (tap a flipped card to declare a color when he has more than one
+vulnerability). His penalty only happens on Darkness. The progress left on Callous counts toward
+his difficulty. Immortality blocks the win while faceup, and its back flips it up again on a roll
+with no matching skill dice. Win screen shows the achievements you earned.
+
+Testing: add `?debug` to the URL to get `window.KD` (game state and a few engine functions).
+
+Not tracked yet: the achievements that happen mid-game or on a loss (only win-screen ones show).
