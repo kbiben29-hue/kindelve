@@ -1,0 +1,1652 @@
+{
+ "box": "callous-lab",
+ "name": "Kinfire Delve: Callous' Lab",
+ "master": "Callous",
+ "firstGameWell": [
+  "the-triplets",
+  "callous-cipher",
+  "inky-morass",
+  "planetarium"
+ ],
+ "well": [
+  {
+   "id": "callous-lab/well/callous-cipher",
+   "box": "callous-lab",
+   "category": "well",
+   "kind": "challenge",
+   "name": "Callous' Cipher",
+   "copies": 1,
+   "image": "images/callous-lab/well/callous-cipher.webp",
+   "back": "images/callous-lab/well/_back.webp",
+   "text": "If completed, set this challenge aside. **Once this challenge is completed, all non-COMBAT challenges enter play with 2 progress on them.**",
+   "challengeType": "Puzzle",
+   "color": "blue",
+   "difficulty": 14,
+   "reward": [
+    4,
+    "delve"
+   ],
+   "penalty": null
+  },
+  {
+   "id": "callous-lab/well/closing-gateway",
+   "box": "callous-lab",
+   "category": "well",
+   "kind": "challenge",
+   "name": "Closing Gateway",
+   "copies": 2,
+   "image": "images/callous-lab/well/closing-gateway.webp",
+   "back": "images/callous-lab/well/_back.webp",
+   "text": "**If you gain any {exhaust}, lose the game.**",
+   "challengeType": "Puzzle",
+   "color": "green",
+   "difficulty": 8,
+   "reward": [
+    4,
+    "delve"
+   ],
+   "penalty": [
+    1,
+    "discard"
+   ]
+  },
+  {
+   "id": "callous-lab/well/cryptic-device",
+   "box": "callous-lab",
+   "category": "well",
+   "kind": "challenge",
+   "name": "Cryptic Device",
+   "copies": 2,
+   "image": "images/callous-lab/well/cryptic-device.webp",
+   "back": "images/callous-lab/well/_back.webp",
+   "text": "When completed, {lantern} and you may discard one other challenge of your choice.",
+   "challengeType": "Puzzle",
+   "color": "blue",
+   "difficulty": 7,
+   "reward": [
+    "special"
+   ],
+   "penalty": [
+    1,
+    "damage"
+   ]
+  },
+  {
+   "id": "callous-lab/well/crystal-brute",
+   "box": "callous-lab",
+   "category": "well",
+   "kind": "challenge",
+   "name": "Crystal Brute",
+   "copies": 2,
+   "image": "images/callous-lab/well/crystal-brute.webp",
+   "back": "images/callous-lab/well/_back.webp",
+   "text": "If this challenge would be discarded during your turn, discard your hand instead.",
+   "challengeType": "Combat",
+   "color": "red",
+   "difficulty": 8,
+   "reward": [
+    3,
+    "delve"
+   ],
+   "penalty": [
+    2,
+    "damage"
+   ]
+  },
+  {
+   "id": "callous-lab/well/exquisite-bloom",
+   "box": "callous-lab",
+   "category": "well",
+   "kind": "challenge",
+   "name": "Exquisite Bloom",
+   "copies": 1,
+   "image": "images/callous-lab/well/exquisite-bloom.webp",
+   "back": "images/callous-lab/well/_back.webp",
+   "text": "If failed, discard 1 card for every progress this challenge still needs to be completed.",
+   "challengeType": "Trap",
+   "color": "red",
+   "difficulty": 8,
+   "reward": [
+    5,
+    "delve"
+   ],
+   "penalty": [
+    "special"
+   ]
+  },
+  {
+   "id": "callous-lab/well/extraction-room",
+   "box": "callous-lab",
+   "category": "well",
+   "kind": "challenge",
+   "name": "Extraction Room",
+   "copies": 3,
+   "image": "images/callous-lab/well/extraction-room.webp",
+   "back": "images/callous-lab/well/_back.webp",
+   "text": "If failed, remove 1 progress from Callous, plus 1 extra progress for each \"Husk\" in play. If completed, 3{delve} and add 2 progress to Callous.",
+   "challengeType": "Obstacle",
+   "color": "green",
+   "difficulty": 8,
+   "reward": [
+    "special"
+   ],
+   "penalty": [
+    "special"
+   ]
+  },
+  {
+   "id": "callous-lab/well/failed-experiment",
+   "box": "callous-lab",
+   "category": "well",
+   "kind": "challenge",
+   "name": "Failed Experiment",
+   "copies": 3,
+   "image": "images/callous-lab/well/failed-experiment.webp",
+   "back": "images/callous-lab/well/_back.webp",
+   "text": "This challenge cannot be discarded. **Each time another challenge is discarded, suffer 2{damage}.**",
+   "challengeType": "Combat",
+   "color": "green",
+   "difficulty": 7,
+   "reward": [
+    2,
+    "delve"
+   ],
+   "penalty": [
+    1,
+    "damage"
+   ]
+  },
+  {
+   "id": "callous-lab/well/guardian",
+   "box": "callous-lab",
+   "category": "well",
+   "kind": "challenge",
+   "name": "Guardian",
+   "copies": 3,
+   "image": "images/callous-lab/well/guardian.webp",
+   "back": "images/callous-lab/well/_back.webp",
+   "text": "**Progress cannot be added to any non-\"Guardian\" challenge.**",
+   "challengeType": "Combat",
+   "color": "blue",
+   "difficulty": 8,
+   "reward": [
+    5,
+    "delve"
+   ],
+   "penalty": [
+    1,
+    "damage"
+   ]
+  },
+  {
+   "id": "callous-lab/well/hungry-chest",
+   "box": "callous-lab",
+   "category": "well",
+   "kind": "challenge",
+   "name": "Hungry Chest",
+   "copies": 3,
+   "image": "images/callous-lab/well/hungry-chest.webp",
+   "back": "images/callous-lab/well/_back.webp",
+   "text": "**When this challenge enters play, move 1 progress from every other card to it.**",
+   "challengeType": "Trap",
+   "color": "red",
+   "difficulty": 5,
+   "reward": null,
+   "penalty": null
+  },
+  {
+   "id": "callous-lab/well/husk-blue",
+   "box": "callous-lab",
+   "category": "well",
+   "kind": "challenge",
+   "name": "Husk",
+   "copies": 3,
+   "image": "images/callous-lab/well/husk-blue.webp",
+   "back": "images/callous-lab/well/_back.webp",
+   "text": "**When this challenge enters play, remove 1 progress from Callous.**",
+   "challengeType": "Combat",
+   "color": "blue",
+   "difficulty": 7,
+   "reward": [
+    3,
+    "delve"
+   ],
+   "penalty": [
+    1,
+    "damage"
+   ]
+  },
+  {
+   "id": "callous-lab/well/husk-green",
+   "box": "callous-lab",
+   "category": "well",
+   "kind": "challenge",
+   "name": "Husk",
+   "copies": 3,
+   "image": "images/callous-lab/well/husk-green.webp",
+   "back": "images/callous-lab/well/_back.webp",
+   "text": "**When this challenge enters play, remove 1 progress from Callous.**",
+   "challengeType": "Combat",
+   "color": "green",
+   "difficulty": 7,
+   "reward": [
+    3,
+    "delve"
+   ],
+   "penalty": [
+    1,
+    "damage"
+   ]
+  },
+  {
+   "id": "callous-lab/well/husk-red",
+   "box": "callous-lab",
+   "category": "well",
+   "kind": "challenge",
+   "name": "Husk",
+   "copies": 3,
+   "image": "images/callous-lab/well/husk-red.webp",
+   "back": "images/callous-lab/well/_back.webp",
+   "text": "**When this challenge enters play, remove 1 progress from Callous.**",
+   "challengeType": "Combat",
+   "color": "red",
+   "difficulty": 7,
+   "reward": [
+    3,
+    "delve"
+   ],
+   "penalty": [
+    1,
+    "damage"
+   ]
+  },
+  {
+   "id": "callous-lab/well/hypnotic-eye",
+   "box": "callous-lab",
+   "category": "well",
+   "kind": "challenge",
+   "name": "Hypnotic Eye",
+   "copies": 1,
+   "image": "images/callous-lab/well/hypnotic-eye.webp",
+   "back": "images/callous-lab/well/_back.webp",
+   "text": "**If you must discard more cards than you have in hand, lose the game.**",
+   "challengeType": "Trap",
+   "color": "blue",
+   "difficulty": 8,
+   "reward": [
+    3,
+    "delve"
+   ],
+   "penalty": [
+    1,
+    "discard"
+   ]
+  },
+  {
+   "id": "callous-lab/well/immortalitys-end",
+   "box": "callous-lab",
+   "category": "well",
+   "kind": "event",
+   "name": "Immortality's End",
+   "copies": 1,
+   "image": "images/callous-lab/well/immortalitys-end.webp",
+   "back": "images/callous-lab/well/_back.webp",
+   "text": "Add 2 progress to Callous and set this card aside. **If there are 13 or more progress on Callous when you reach the bottom of the Well, you win the game.**"
+  },
+  {
+   "id": "callous-lab/well/inky-morass",
+   "box": "callous-lab",
+   "category": "well",
+   "kind": "challenge",
+   "name": "Inky Morass",
+   "copies": 1,
+   "image": "images/callous-lab/well/inky-morass.webp",
+   "back": "images/callous-lab/well/_back.webp",
+   "text": "When you attempt this challenge, you must first discard a card.",
+   "challengeType": "Trap",
+   "color": "red",
+   "difficulty": 9,
+   "reward": [
+    5,
+    "delve"
+   ],
+   "penalty": null
+  },
+  {
+   "id": "callous-lab/well/laboratory",
+   "box": "callous-lab",
+   "category": "well",
+   "kind": "challenge",
+   "name": "Laboratory",
+   "copies": 1,
+   "image": "images/callous-lab/well/laboratory.webp",
+   "back": "images/callous-lab/well/_back.webp",
+   "text": "**Any {damage} you suffer from other sources is doubled.**",
+   "challengeType": "Obstacle",
+   "color": "red",
+   "difficulty": 6,
+   "reward": [
+    1,
+    "delve"
+   ],
+   "penalty": [
+    4,
+    "damage"
+   ]
+  },
+  {
+   "id": "callous-lab/well/library",
+   "box": "callous-lab",
+   "category": "well",
+   "kind": "challenge",
+   "name": "Library",
+   "copies": 1,
+   "image": "images/callous-lab/well/library.webp",
+   "back": "images/callous-lab/well/_back.webp",
+   "text": "**Add 2 progress to this challenge at the end of each turn, regardless of other game effects.**",
+   "challengeType": "Obstacle",
+   "color": "blue",
+   "difficulty": 12,
+   "reward": [
+    2,
+    "exhaust"
+   ],
+   "penalty": [
+    2,
+    "delve"
+   ]
+  },
+  {
+   "id": "callous-lab/well/meditation-room",
+   "box": "callous-lab",
+   "category": "well",
+   "kind": "challenge",
+   "name": "Meditation Room",
+   "copies": 1,
+   "image": "images/callous-lab/well/meditation-room.webp",
+   "back": "images/callous-lab/well/_back.webp",
+   "text": "",
+   "challengeType": "Obstacle",
+   "color": "blue",
+   "difficulty": 7,
+   "reward": [
+    3,
+    "heal"
+   ],
+   "penalty": [
+    1,
+    "exhaust"
+   ]
+  },
+  {
+   "id": "callous-lab/well/mental-parasite",
+   "box": "callous-lab",
+   "category": "well",
+   "kind": "challenge",
+   "name": "Mental Parasite",
+   "copies": 2,
+   "image": "images/callous-lab/well/mental-parasite.webp",
+   "back": "images/callous-lab/well/_back.webp",
+   "text": "**Each time you roll {dark}, discard a card.**",
+   "challengeType": "Trap",
+   "color": "blue",
+   "difficulty": 8,
+   "reward": [
+    3,
+    "delve"
+   ],
+   "penalty": [
+    2,
+    "discard"
+   ]
+  },
+  {
+   "id": "callous-lab/well/observer",
+   "box": "callous-lab",
+   "category": "well",
+   "kind": "challenge",
+   "name": "Observer",
+   "copies": 3,
+   "image": "images/callous-lab/well/observer.webp",
+   "back": "images/callous-lab/well/_back.webp",
+   "text": "**Each time a challenge is failed, discard it.**",
+   "challengeType": "Combat",
+   "color": "blue",
+   "difficulty": 6,
+   "reward": [
+    1,
+    "delve"
+   ],
+   "penalty": [
+    6,
+    "retreat"
+   ]
+  },
+  {
+   "id": "callous-lab/well/planetarium",
+   "box": "callous-lab",
+   "category": "well",
+   "kind": "challenge",
+   "name": "Planetarium",
+   "copies": 1,
+   "image": "images/callous-lab/well/planetarium.webp",
+   "back": "images/callous-lab/well/_back.webp",
+   "text": "If completed, draw 1 card for every excess progress on this challenge.",
+   "challengeType": "Obstacle",
+   "color": "green",
+   "difficulty": 7,
+   "reward": [
+    2,
+    "delve"
+   ],
+   "penalty": [
+    1,
+    "damage"
+   ]
+  },
+  {
+   "id": "callous-lab/well/resonant-stone",
+   "box": "callous-lab",
+   "category": "well",
+   "kind": "challenge",
+   "name": "Resonant Stone",
+   "copies": 4,
+   "image": "images/callous-lab/well/resonant-stone.webp",
+   "back": "images/callous-lab/well/_back.webp",
+   "text": "**All other challenges gain -1 difficulty. If you fail any other challenge, fail it one extra time.**",
+   "challengeType": "Puzzle",
+   "color": "red",
+   "difficulty": 8,
+   "reward": [
+    3,
+    "delve"
+   ],
+   "penalty": [
+    1,
+    "damage"
+   ]
+  },
+  {
+   "id": "callous-lab/well/sapience-test",
+   "box": "callous-lab",
+   "category": "well",
+   "kind": "challenge",
+   "name": "Sapience Test",
+   "copies": 1,
+   "image": "images/callous-lab/well/sapience-test.webp",
+   "back": "images/callous-lab/well/_back.webp",
+   "text": "If failed, you may discard this challenge instead of suffering its penalty.",
+   "challengeType": "Puzzle",
+   "color": "blue",
+   "difficulty": 13,
+   "reward": [
+    13,
+    "delve"
+   ],
+   "penalty": [
+    3,
+    "discard"
+   ]
+  },
+  {
+   "id": "callous-lab/well/seeking-orbs",
+   "box": "callous-lab",
+   "category": "well",
+   "kind": "challenge",
+   "name": "Seeking Orbs",
+   "copies": 1,
+   "image": "images/callous-lab/well/seeking-orbs.webp",
+   "back": "images/callous-lab/well/_back.webp",
+   "text": "**Each time you fail another challenge and roll {dark}, suffer 1{damage} from this challenge.**",
+   "challengeType": "Trap",
+   "color": "green",
+   "difficulty": 11,
+   "reward": [
+    5,
+    "delve"
+   ],
+   "penalty": [
+    1,
+    "damage"
+   ]
+  },
+  {
+   "id": "callous-lab/well/stolen-essence",
+   "box": "callous-lab",
+   "category": "well",
+   "kind": "event",
+   "name": "Stolen Essence",
+   "copies": 2,
+   "image": "images/callous-lab/well/stolen-essence.webp",
+   "back": "images/callous-lab/well/_back.webp",
+   "text": "Discard this card and a challenge. If it is a \"Husk\" discard your hand and draw a new hand without gaining an {exhaust}."
+  },
+  {
+   "id": "callous-lab/well/the-anomaly",
+   "box": "callous-lab",
+   "category": "well",
+   "kind": "challenge",
+   "name": "The Anomaly",
+   "copies": 1,
+   "image": "images/callous-lab/well/the-anomaly.webp",
+   "back": "images/callous-lab/well/_back.webp",
+   "text": "You may not attempt this challenge. **Suffer 1{damage} for each card you discard from your hand.**",
+   "challengeType": "Combat",
+   "color": "black",
+   "difficulty": 5,
+   "reward": [
+    8,
+    "delve"
+   ],
+   "penalty": null
+  },
+  {
+   "id": "callous-lab/well/the-gigant",
+   "box": "callous-lab",
+   "category": "well",
+   "kind": "challenge",
+   "name": "The Gigant",
+   "copies": 1,
+   "image": "images/callous-lab/well/the-gigant.webp",
+   "back": "images/callous-lab/well/_back.webp",
+   "text": "If this challenge would be discarded, instead add 5 progress to it.",
+   "challengeType": "Combat",
+   "color": "red",
+   "difficulty": 20,
+   "reward": [
+    12,
+    "delve"
+   ],
+   "penalty": [
+    1,
+    "damage"
+   ]
+  },
+  {
+   "id": "callous-lab/well/the-gravesite",
+   "box": "callous-lab",
+   "category": "well",
+   "kind": "challenge",
+   "name": "The Gravesite",
+   "copies": 1,
+   "image": "images/callous-lab/well/the-gravesite.webp",
+   "back": "images/callous-lab/well/_back.webp",
+   "text": "If completed, add 2 progress to Callous. If discarded, lose the game.",
+   "challengeType": "Obstacle",
+   "color": "red",
+   "difficulty": 7,
+   "reward": [
+    2,
+    "delve"
+   ],
+   "penalty": [
+    2,
+    "damage"
+   ]
+  },
+  {
+   "id": "callous-lab/well/the-healing-pool",
+   "box": "callous-lab",
+   "category": "well",
+   "kind": "event",
+   "name": "The Healing Pool",
+   "copies": 1,
+   "image": "images/callous-lab/well/the-healing-pool.webp",
+   "back": "images/callous-lab/well/_back.webp",
+   "text": "Regain 3{heal}, then remove 2 progress from Callous and discard this card."
+  },
+  {
+   "id": "callous-lab/well/the-lifeform",
+   "box": "callous-lab",
+   "category": "well",
+   "kind": "challenge",
+   "name": "The Lifeform",
+   "copies": 1,
+   "image": "images/callous-lab/well/the-lifeform.webp",
+   "back": "images/callous-lab/well/_back.webp",
+   "text": "If failed, suffer {damage} equal to the value of the action you played (10{damage} if you did not play an action).",
+   "challengeType": "Combat",
+   "color": "green",
+   "difficulty": 7,
+   "reward": [
+    1,
+    "lantern"
+   ],
+   "penalty": [
+    "special"
+   ]
+  },
+  {
+   "id": "callous-lab/well/the-triplets",
+   "box": "callous-lab",
+   "category": "well",
+   "kind": "challenge",
+   "name": "The Triplets",
+   "copies": 3,
+   "image": "images/callous-lab/well/the-triplets.webp",
+   "back": "images/callous-lab/well/_back.webp",
+   "text": "**Every other copy of \"The Triplets\" gains +7 difficulty.**",
+   "challengeType": "Combat",
+   "color": "green",
+   "difficulty": 7,
+   "reward": [
+    4,
+    "delve"
+   ],
+   "penalty": [
+    1,
+    "damage"
+   ]
+  }
+ ],
+ "masters": [
+  {
+   "id": "callous-lab/master/callous-seeking-a-cure",
+   "category": "master-back",
+   "name": "Callous",
+   "subtitle": "Seeking a Cure",
+   "image": "images/callous-lab/master/callous-seeking-a-cure.webp",
+   "text": "Place 10 progress on Callous at the start of the game. If it is removed from him before you reach the bottom of the Well, lose the game.",
+   "note": "Shared back of all 3 Master cards. Its text is in effect while the Master is facedown."
+  },
+  {
+   "id": "callous-lab/master/the-art-of-war",
+   "category": "master",
+   "name": "The Art of War",
+   "code": "MAS-KD3-0042",
+   "challengeType": "Combat",
+   "color": "black",
+   "difficulty": 20,
+   "penalty": [
+    "dark",
+    [
+     1,
+     "damage"
+    ]
+   ],
+   "text": "+5 difficulty for every faceup gauntlet card.",
+   "image": "images/callous-lab/master/the-art-of-war.webp",
+   "back": "images/callous-lab/master/callous-seeking-a-cure.webp"
+  },
+  {
+   "id": "callous-lab/master/battle-of-wits",
+   "category": "master",
+   "name": "Battle of Wits",
+   "code": "MAS-KD3-0041",
+   "challengeType": "Puzzle",
+   "color": "black",
+   "difficulty": 25,
+   "penalty": [
+    "dark",
+    [
+     "special"
+    ]
+   ],
+   "text": "If you fail and roll {dark}, discard a card at random from your hand and suffer {damage} equal to its value.",
+   "image": "images/callous-lab/master/battle-of-wits.webp",
+   "back": "images/callous-lab/master/callous-seeking-a-cure.webp"
+  },
+  {
+   "id": "callous-lab/master/mental-landscape",
+   "category": "master",
+   "name": "Mental Landscape",
+   "code": "MAS-KD3-0043",
+   "challengeType": "Trap",
+   "color": "black",
+   "difficulty": 30,
+   "penalty": [
+    "dark",
+    [
+     1,
+     "discard"
+    ]
+   ],
+   "text": "+5 difficulty per {exhaust} card in play.",
+   "image": "images/callous-lab/master/mental-landscape.webp",
+   "back": "images/callous-lab/master/callous-seeking-a-cure.webp"
+  }
+ ],
+ "gauntlet": [
+  {
+   "id": "callous-lab/gauntlet/0001",
+   "category": "gauntlet",
+   "name": "\"0001\"",
+   "code": "MAS-KD3-0107",
+   "challengeType": "Combat",
+   "color": "red",
+   "difficulty": 9,
+   "reward": [
+    "special"
+   ],
+   "penalty": [
+    1,
+    "damage"
+   ],
+   "text": "This challenge cannot be discarded. If you complete this challenge, flip it over.",
+   "image": "images/callous-lab/gauntlet/0001.webp",
+   "back": "images/callous-lab/gauntlet/vulnerable-red.webp",
+   "backText": "Callous is now vulnerable to red actions."
+  },
+  {
+   "id": "callous-lab/gauntlet/0002",
+   "category": "gauntlet",
+   "name": "\"0002\"",
+   "code": "MAS-KD3-0108",
+   "challengeType": "Combat",
+   "color": "green",
+   "difficulty": null,
+   "difficultyText": "∞",
+   "reward": null,
+   "penalty": [
+    2,
+    "exhaust"
+   ],
+   "text": "This challenge cannot be completed. If you discard this challenge, flip it over.",
+   "image": "images/callous-lab/gauntlet/0002.webp",
+   "back": "images/callous-lab/gauntlet/vulnerable-green.webp",
+   "backText": "Callous is now vulnerable to green actions."
+  },
+  {
+   "id": "callous-lab/gauntlet/vulnerable-blue",
+   "category": "gauntlet",
+   "name": "(front not scanned yet)",
+   "image": null,
+   "back": "images/callous-lab/gauntlet/vulnerable-blue.webp",
+   "backText": "Callous is now vulnerable to blue actions."
+  },
+  {
+   "id": "callous-lab/gauntlet/but-all-things-come-to-an-end",
+   "category": "gauntlet",
+   "name": "(front not scanned yet)",
+   "image": null,
+   "back": "images/callous-lab/gauntlet/but-all-things-come-to-an-end.webp",
+   "backText": "When rolling, if none of the 3 skill dice match the challenge's color, turn this card faceup."
+  }
+ ],
+ "exhausted": [
+  {
+   "id": "callous-lab/exhausted/callous-grows-angry",
+   "category": "exhausted",
+   "name": "Callous Grows Angry",
+   "code": "MAS-KD3-0105",
+   "text": "Each time you suffer 1 or more {damage}, suffer 1 extra {damage}.",
+   "image": "images/callous-lab/exhausted/callous-grows-angry.webp",
+   "back": "images/callous-lab/exhausted/exhausted-back.webp"
+  },
+  {
+   "id": "callous-lab/exhausted/callous-grows-bored",
+   "category": "exhausted",
+   "name": "Callous Grows Bored",
+   "code": "MAS-KD3-0104",
+   "text": "Each time you discard 1 or more cards from your hand, discard 1 extra card.",
+   "image": "images/callous-lab/exhausted/callous-grows-bored.webp",
+   "back": "images/callous-lab/exhausted/exhausted-back.webp"
+  },
+  {
+   "id": "callous-lab/exhausted/drained",
+   "category": "exhausted",
+   "name": "Drained",
+   "code": "MAS-KD3-0101",
+   "text": "Remove 1 progress from Callous (5 if you've reached the bottom of the Well), then shuffle this card back into the Exhausted deck.",
+   "image": "images/callous-lab/exhausted/drained.webp",
+   "back": "images/callous-lab/exhausted/exhausted-back.webp"
+  },
+  {
+   "id": "callous-lab/exhausted/give-me-your-essence",
+   "category": "exhausted",
+   "name": "Give Me Your Essence!",
+   "code": "MAS-KD3-0106",
+   "text": "At the end of each turn, either suffer 1{damage} or remove 1 progress from Callous.",
+   "image": "images/callous-lab/exhausted/give-me-your-essence.webp",
+   "back": "images/callous-lab/exhausted/exhausted-back.webp"
+  },
+  {
+   "id": "callous-lab/exhausted/life-leeched-away",
+   "category": "exhausted",
+   "name": "Life Leeched Away",
+   "code": "MAS-KD3-0102",
+   "text": "Remove 2 progress from Callous (10 if you've reached the bottom of the Well), then shuffle this card back into the Exhausted deck.",
+   "image": "images/callous-lab/exhausted/life-leeched-away.webp",
+   "back": "images/callous-lab/exhausted/exhausted-back.webp"
+  },
+  {
+   "id": "callous-lab/exhausted/looming-doom",
+   "category": "exhausted",
+   "name": "Looming Doom",
+   "code": "MAS-KD3-0103",
+   "text": "If you've reached the bottom of the Well, suffer 2{damage}. Then, shuffle this card back into the Exhausted deck.",
+   "image": "images/callous-lab/exhausted/looming-doom.webp",
+   "back": "images/callous-lab/exhausted/exhausted-back.webp"
+  }
+ ],
+ "seekers": [
+  {
+   "id": "callous-lab/roland",
+   "category": "seeker",
+   "name": "Roland Wordforger",
+   "title": "True Friend",
+   "code": "ROL-KD3-0001",
+   "effectIcon": "fire",
+   "text": "Each time you boost with a {fire}, the boosted Seeker may draw a card.",
+   "image": "images/callous-lab/seekers/roland-character.webp",
+   "back": "images/callous-lab/seekers/roland-character-back.webp",
+   "lantern": {
+    "name": "Purity",
+    "title": "Fire's Cleansing",
+    "code": "ROL-KD3-0002",
+    "value": 5,
+    "colors": [
+     "white"
+    ],
+    "text": "Before this action, discard as many cards as you wish. +1 per {fire} in your discard pile.",
+    "image": "images/callous-lab/seekers/roland-lantern.webp",
+    "back": null
+   },
+   "skillBack": "images/callous-lab/seekers/roland-skill-back.webp"
+  },
+  {
+   "id": "callous-lab/valora",
+   "category": "seeker",
+   "name": "Valora Helmsman",
+   "title": "Guardian From Afar",
+   "code": "VAL-KD3-0021",
+   "effectIcon": "arrow",
+   "text": "For each {arrow} you play as an action or boost, you may add 1 progress to any challenge not currently being attempted.",
+   "image": "images/callous-lab/seekers/valora-character.webp",
+   "back": "images/callous-lab/seekers/valora-character-back.webp",
+   "lantern": {
+    "name": "Snipe",
+    "title": "Relentless Hunter",
+    "code": "VAL-KD3-0022",
+    "value": "X",
+    "colors": [
+     "white"
+    ],
+    "text": "Do not roll this turn. X is equal to any value from 0 to 7, your choice.",
+    "image": "images/callous-lab/seekers/valora-lantern.webp",
+    "back": null
+   },
+   "skillBack": "images/callous-lab/seekers/valora-skill-back.webp"
+  }
+ ],
+ "skills": [
+  {
+   "id": "callous-lab/roland/a-scholars-heart",
+   "category": "skill",
+   "seeker": "roland",
+   "name": "A Scholar's Heart",
+   "value": 4,
+   "colors": [
+    "white"
+   ],
+   "effectIcon": null,
+   "text": "-2 if attempting a COMBAT.",
+   "boost": {
+    "value": 2,
+    "colors": [
+     "white"
+    ],
+    "bonus": null
+   },
+   "image": "images/callous-lab/seekers/roland/a-scholars-heart.webp",
+   "back": "images/callous-lab/seekers/roland-skill-back.webp"
+  },
+  {
+   "id": "callous-lab/roland/bookworm",
+   "category": "skill",
+   "seeker": "roland",
+   "name": "Bookworm",
+   "value": 3,
+   "colors": [
+    "blue"
+   ],
+   "effectIcon": null,
+   "text": "",
+   "boost": {
+    "value": 1,
+    "colors": [
+     "white"
+    ],
+    "bonus": "+3 vs. Puzzle"
+   },
+   "image": "images/callous-lab/seekers/roland/bookworm.webp",
+   "back": "images/callous-lab/seekers/roland-skill-back.webp"
+  },
+  {
+   "id": "callous-lab/roland/fireball",
+   "category": "skill",
+   "seeker": "roland",
+   "name": "Fireball",
+   "value": 5,
+   "colors": [
+    "red"
+   ],
+   "effectIcon": "fire",
+   "text": "After this action, suffer 1{damage} (which can't be prevented) and shuffle this card back into your deck.",
+   "boost": {
+    "value": 2,
+    "colors": [
+     "white"
+    ],
+    "bonus": "(+{fire})"
+   },
+   "image": "images/callous-lab/seekers/roland/fireball.webp",
+   "back": "images/callous-lab/seekers/roland-skill-back.webp"
+  },
+  {
+   "id": "callous-lab/roland/firebolt",
+   "category": "skill",
+   "seeker": "roland",
+   "name": "Firebolt",
+   "value": 2,
+   "colors": [
+    "red"
+   ],
+   "effectIcon": "fire",
+   "text": "+2 for each {fire} you discard.",
+   "boost": {
+    "value": 1,
+    "colors": [
+     "white"
+    ],
+    "bonus": "(+{fire})"
+   },
+   "image": "images/callous-lab/seekers/roland/firebolt.webp",
+   "back": "images/callous-lab/seekers/roland-skill-back.webp"
+  },
+  {
+   "id": "callous-lab/roland/foxfire",
+   "category": "skill",
+   "seeker": "roland",
+   "name": "Foxfire",
+   "value": 2,
+   "colors": [
+    "blue"
+   ],
+   "effectIcon": "fire",
+   "text": "After this action, draw a card. Each Seeker that boosted this action draws 1 card per card they used to boost this action.",
+   "boost": {
+    "value": 1,
+    "colors": [
+     "white"
+    ],
+    "bonus": "(+{fire})"
+   },
+   "image": "images/callous-lab/seekers/roland/foxfire.webp",
+   "back": "images/callous-lab/seekers/roland-skill-back.webp"
+  },
+  {
+   "id": "callous-lab/roland/generous",
+   "category": "skill",
+   "seeker": "roland",
+   "name": "Generous",
+   "value": 2,
+   "colors": [
+    "white"
+   ],
+   "effectIcon": null,
+   "text": "After this action, discard any number of cards and choose a Seeker. That Seeker draws as many cards as you discarded.",
+   "boost": {
+    "value": 1,
+    "colors": [
+     "white"
+    ],
+    "bonus": null
+   },
+   "image": "images/callous-lab/seekers/roland/generous.webp",
+   "back": "images/callous-lab/seekers/roland-skill-back.webp"
+  },
+  {
+   "id": "callous-lab/roland/hammer-and-tongs",
+   "category": "skill",
+   "seeker": "roland",
+   "name": "Hammer and Tongs",
+   "value": 3,
+   "colors": [
+    "blue",
+    "green"
+   ],
+   "effectIcon": "fire",
+   "text": "If you fail a challenge, ignore its penalty.",
+   "boost": {
+    "value": 1,
+    "colors": [
+     "white"
+    ],
+    "bonus": "(+{fire})"
+   },
+   "image": "images/callous-lab/seekers/roland/hammer-and-tongs.webp",
+   "back": "images/callous-lab/seekers/roland-skill-back.webp"
+  },
+  {
+   "id": "callous-lab/roland/hot-blooded",
+   "category": "skill",
+   "seeker": "roland",
+   "name": "Hot-Blooded",
+   "value": 4,
+   "colors": [
+    "green",
+    "red"
+   ],
+   "effectIcon": "fire",
+   "text": "After this action, you may {lantern} or -1{exhaust} by shuffling your discard pile (not including this card) back into your deck.",
+   "boost": {
+    "value": 2,
+    "colors": [
+     "white"
+    ],
+    "bonus": "(+{fire})"
+   },
+   "image": "images/callous-lab/seekers/roland/hot-blooded.webp",
+   "back": "images/callous-lab/seekers/roland-skill-back.webp"
+  },
+  {
+   "id": "callous-lab/roland/ingenious",
+   "category": "skill",
+   "seeker": "roland",
+   "name": "Ingenious",
+   "value": 3,
+   "colors": [
+    "white"
+   ],
+   "effectIcon": null,
+   "text": "After this action, choose a card from your hand (if you have any left) and place it on top of your deck.",
+   "boost": {
+    "value": 1,
+    "colors": [
+     "white"
+    ],
+    "bonus": "+3 vs. Trap"
+   },
+   "image": "images/callous-lab/seekers/roland/ingenious.webp",
+   "back": "images/callous-lab/seekers/roland-skill-back.webp"
+  },
+  {
+   "id": "callous-lab/roland/leech-charm",
+   "category": "skill",
+   "seeker": "roland",
+   "name": "Leech Charm",
+   "value": 2,
+   "colors": [
+    "blue"
+   ],
+   "effectIcon": "fire",
+   "text": "Discard at the start of any turn to add 1 progress to a challenge of your choice for each {fire} in your discard pile.",
+   "boost": {
+    "value": 1,
+    "colors": [
+     "white"
+    ],
+    "bonus": "(+{fire})"
+   },
+   "image": "images/callous-lab/seekers/roland/leech-charm.webp",
+   "back": "images/callous-lab/seekers/roland-skill-back.webp"
+  },
+  {
+   "id": "callous-lab/roland/loyal-and-true",
+   "category": "skill",
+   "seeker": "roland",
+   "name": "Loyal and True",
+   "value": 2,
+   "colors": [
+    "blue"
+   ],
+   "effectIcon": null,
+   "text": "After this action, unless your hand is empty, you may return this card to your hand.",
+   "boost": {
+    "value": 1,
+    "colors": [
+     "white"
+    ],
+    "bonus": null
+   },
+   "image": "images/callous-lab/seekers/roland/loyal-and-true.webp",
+   "back": "images/callous-lab/seekers/roland-skill-back.webp"
+  },
+  {
+   "id": "callous-lab/roland/lucky-beard-comb",
+   "category": "skill",
+   "seeker": "roland",
+   "name": "Lucky Beard Comb",
+   "value": 0,
+   "colors": [
+    "green",
+    "red"
+   ],
+   "effectIcon": null,
+   "text": "Before rolling, discard the top card of your deck. This card's value is equal to that of the discarded card's value, +2 if it is a {fire}.",
+   "boost": {
+    "value": 1,
+    "colors": [
+     "white"
+    ],
+    "bonus": null
+   },
+   "image": "images/callous-lab/seekers/roland/lucky-beard-comb.webp",
+   "back": "images/callous-lab/seekers/roland-skill-back.webp"
+  },
+  {
+   "id": "callous-lab/roland/master-of-magic",
+   "category": "skill",
+   "seeker": "roland",
+   "name": "Master of Magic",
+   "value": 2,
+   "colors": [
+    "blue",
+    "green"
+   ],
+   "effectIcon": "fire",
+   "text": "Discard at the start of any turn to search your deck for a card and add it to your hand. Then shuffle your deck.",
+   "boost": {
+    "value": 2,
+    "colors": [
+     "white"
+    ],
+    "bonus": "(+{fire})"
+   },
+   "image": "images/callous-lab/seekers/roland/master-of-magic.webp",
+   "back": "images/callous-lab/seekers/roland-skill-back.webp"
+  },
+  {
+   "id": "callous-lab/roland/meteor-throw",
+   "category": "skill",
+   "seeker": "roland",
+   "name": "Meteor Throw",
+   "value": 3,
+   "colors": [
+    "red",
+    "blue"
+   ],
+   "effectIcon": "fire",
+   "text": "If you fail a COMBAT, discard it without suffering its penalty.",
+   "boost": {
+    "value": 2,
+    "colors": [
+     "white"
+    ],
+    "bonus": "(+{fire})"
+   },
+   "image": "images/callous-lab/seekers/roland/meteor-throw.webp",
+   "back": "images/callous-lab/seekers/roland-skill-back.webp"
+  },
+  {
+   "id": "callous-lab/roland/reluctant-veteran",
+   "category": "skill",
+   "seeker": "roland",
+   "name": "Reluctant Veteran",
+   "value": 3,
+   "colors": [
+    "red"
+   ],
+   "effectIcon": null,
+   "text": "",
+   "boost": {
+    "value": 1,
+    "colors": [
+     "white"
+    ],
+    "bonus": "+3 vs. Obstacle"
+   },
+   "image": "images/callous-lab/seekers/roland/reluctant-veteran.webp",
+   "back": "images/callous-lab/seekers/roland-skill-back.webp"
+  },
+  {
+   "id": "callous-lab/roland/stout-build",
+   "category": "skill",
+   "seeker": "roland",
+   "name": "Stout Build",
+   "value": 2,
+   "colors": [
+    "red"
+   ],
+   "effectIcon": null,
+   "text": "Ignore 1{damage} you suffer this turn.",
+   "boost": {
+    "value": 1,
+    "colors": [
+     "white"
+    ],
+    "bonus": null
+   },
+   "image": "images/callous-lab/seekers/roland/stout-build.webp",
+   "back": "images/callous-lab/seekers/roland-skill-back.webp"
+  },
+  {
+   "id": "callous-lab/roland/test-of-mettle",
+   "category": "skill",
+   "seeker": "roland",
+   "name": "Test of Mettle",
+   "value": 1,
+   "colors": [
+    "blue"
+   ],
+   "effectIcon": "fire",
+   "text": "After this action, choose another challenge and add 1 progress to it for every {fire} in your discard pile.",
+   "boost": {
+    "value": 1,
+    "colors": [
+     "white"
+    ],
+    "bonus": "(+{fire})"
+   },
+   "image": "images/callous-lab/seekers/roland/test-of-mettle.webp",
+   "back": "images/callous-lab/seekers/roland-skill-back.webp"
+  },
+  {
+   "id": "callous-lab/roland/well-timed-blow",
+   "category": "skill",
+   "seeker": "roland",
+   "name": "Well-Timed Blow",
+   "value": 0,
+   "colors": [
+    "blue",
+    "green"
+   ],
+   "effectIcon": null,
+   "text": "Don't roll this turn. +1 per {fire} in your discard pile.",
+   "boost": {
+    "value": 1,
+    "colors": [
+     "white"
+    ],
+    "bonus": null
+   },
+   "image": "images/callous-lab/seekers/roland/well-timed-blow.webp",
+   "back": "images/callous-lab/seekers/roland-skill-back.webp"
+  },
+  {
+   "id": "callous-lab/valora/acid-arrow",
+   "category": "skill",
+   "seeker": "valora",
+   "name": "Acid Arrow",
+   "value": 1,
+   "colors": [
+    "blue",
+    "green"
+   ],
+   "effectIcon": "arrow",
+   "text": "After this action, place 2 extra progress on the challenge you chose for the \"Guardian From Afar\" ability.",
+   "boost": {
+    "value": 1,
+    "colors": [
+     "blue"
+    ],
+    "bonus": "(+{arrow})"
+   },
+   "image": "images/callous-lab/seekers/valora/acid-arrow.webp",
+   "back": "images/callous-lab/seekers/valora-skill-back.webp"
+  },
+  {
+   "id": "callous-lab/valora/calm-diplomat",
+   "category": "skill",
+   "seeker": "valora",
+   "name": "Calm Diplomat",
+   "value": 3,
+   "colors": [
+    "green"
+   ],
+   "effectIcon": null,
+   "text": "Discard at the start of any turn to discard a challenge with no progress on it.",
+   "boost": {
+    "value": 2,
+    "colors": [
+     "green"
+    ],
+    "bonus": null
+   },
+   "image": "images/callous-lab/seekers/valora/calm-diplomat.webp",
+   "back": "images/callous-lab/seekers/valora-skill-back.webp"
+  },
+  {
+   "id": "callous-lab/valora/capture-rune",
+   "category": "skill",
+   "seeker": "valora",
+   "name": "Capture Rune",
+   "value": 3,
+   "colors": [
+    "blue"
+   ],
+   "effectIcon": "arrow",
+   "text": "If you fail a COMBAT, ignore the penalty.",
+   "boost": {
+    "value": 1,
+    "colors": [
+     "blue"
+    ],
+    "bonus": "(+{arrow})"
+   },
+   "image": "images/callous-lab/seekers/valora/capture-rune.webp",
+   "back": "images/callous-lab/seekers/valora-skill-back.webp"
+  },
+  {
+   "id": "callous-lab/valora/compassionate",
+   "category": "skill",
+   "seeker": "valora",
+   "name": "Compassionate",
+   "value": null,
+   "colors": [
+    "white"
+   ],
+   "effectIcon": null,
+   "text": "Can't be played as an action.",
+   "boost": {
+    "value": 4,
+    "colors": [
+     "white"
+    ],
+    "bonus": null
+   },
+   "image": "images/callous-lab/seekers/valora/compassionate.webp",
+   "back": "images/callous-lab/seekers/valora-skill-back.webp"
+  },
+  {
+   "id": "callous-lab/valora/eyes-of-the-huntress",
+   "category": "skill",
+   "seeker": "valora",
+   "name": "Eyes of the Huntress",
+   "value": 2,
+   "colors": [
+    "red",
+    "blue"
+   ],
+   "effectIcon": "arrow",
+   "text": "Discard before any Seeker rolls to skip that roll.",
+   "boost": {
+    "value": 1,
+    "colors": [
+     "blue"
+    ],
+    "bonus": "(+{arrow})"
+   },
+   "image": "images/callous-lab/seekers/valora/eyes-of-the-huntress.webp",
+   "back": "images/callous-lab/seekers/valora-skill-back.webp"
+  },
+  {
+   "id": "callous-lab/valora/fleet-arrow",
+   "category": "skill",
+   "seeker": "valora",
+   "name": "Fleet Arrow",
+   "value": 2,
+   "colors": [
+    "green"
+   ],
+   "effectIcon": "arrow",
+   "text": "After this action, draw 2 cards.",
+   "boost": {
+    "value": 1,
+    "colors": [
+     "green"
+    ],
+    "bonus": "(+{arrow})"
+   },
+   "image": "images/callous-lab/seekers/valora/fleet-arrow.webp",
+   "back": "images/callous-lab/seekers/valora-skill-back.webp"
+  },
+  {
+   "id": "callous-lab/valora/honed-reflexes",
+   "category": "skill",
+   "seeker": "valora",
+   "name": "Honed Reflexes",
+   "value": 2,
+   "colors": [
+    "green"
+   ],
+   "effectIcon": null,
+   "text": "If attempting a TRAP, ignore 1{damage}.",
+   "boost": {
+    "value": 1,
+    "colors": [
+     "green"
+    ],
+    "bonus": null
+   },
+   "image": "images/callous-lab/seekers/valora/honed-reflexes.webp",
+   "back": "images/callous-lab/seekers/valora-skill-back.webp"
+  },
+  {
+   "id": "callous-lab/valora/master-tracker",
+   "category": "skill",
+   "seeker": "valora",
+   "name": "Master Tracker",
+   "value": 0,
+   "colors": [
+    "red"
+   ],
+   "effectIcon": null,
+   "text": "If you complete a COMBAT, double any {delve} you receive from it as a reward.",
+   "boost": {
+    "value": 1,
+    "colors": [
+     "red"
+    ],
+    "bonus": null
+   },
+   "image": "images/callous-lab/seekers/valora/master-tracker.webp",
+   "back": "images/callous-lab/seekers/valora-skill-back.webp"
+  },
+  {
+   "id": "callous-lab/valora/noble-education",
+   "category": "skill",
+   "seeker": "valora",
+   "name": "Noble Education",
+   "value": 3,
+   "colors": [
+    "blue",
+    "green"
+   ],
+   "effectIcon": null,
+   "text": "After this action, you may either draw a card or move up to 2 progress from any card to a challenge.",
+   "boost": {
+    "value": 2,
+    "colors": [
+     "blue",
+     "green"
+    ],
+    "bonus": null
+   },
+   "image": "images/callous-lab/seekers/valora/noble-education.webp",
+   "back": "images/callous-lab/seekers/valora-skill-back.webp"
+  },
+  {
+   "id": "callous-lab/valora/quick-shot",
+   "category": "skill",
+   "seeker": "valora",
+   "name": "Quick Shot",
+   "value": 2,
+   "colors": [
+    "green"
+   ],
+   "effectIcon": "arrow",
+   "text": "After this action, if you have any {arrow} left in your hand, you may return this card to your hand.",
+   "boost": {
+    "value": 1,
+    "colors": [
+     "green"
+    ],
+    "bonus": "(+{arrow})"
+   },
+   "image": "images/callous-lab/seekers/valora/quick-shot.webp",
+   "back": "images/callous-lab/seekers/valora-skill-back.webp"
+  },
+  {
+   "id": "callous-lab/valora/sharp-eyes",
+   "category": "skill",
+   "seeker": "valora",
+   "name": "Sharp Eyes",
+   "value": 2,
+   "colors": [
+    "green",
+    "red"
+   ],
+   "effectIcon": "arrow",
+   "text": "Don't roll this turn.",
+   "boost": {
+    "value": 1,
+    "colors": [
+     "green",
+     "red"
+    ],
+    "bonus": "(+{arrow})"
+   },
+   "image": "images/callous-lab/seekers/valora/sharp-eyes.webp",
+   "back": "images/callous-lab/seekers/valora-skill-back.webp"
+  },
+  {
+   "id": "callous-lab/valora/shot-to-the-knee",
+   "category": "skill",
+   "seeker": "valora",
+   "name": "Shot to the Knee",
+   "value": 2,
+   "colors": [
+    "red"
+   ],
+   "effectIcon": "arrow",
+   "text": "+1 for each {arrow} in your hand.",
+   "boost": {
+    "value": 1,
+    "colors": [
+     "red",
+     "blue"
+    ],
+    "bonus": "(+{arrow})"
+   },
+   "image": "images/callous-lab/seekers/valora/shot-to-the-knee.webp",
+   "back": "images/callous-lab/seekers/valora-skill-back.webp"
+  },
+  {
+   "id": "callous-lab/valora/solid-shot",
+   "category": "skill",
+   "seeker": "valora",
+   "name": "Solid Shot",
+   "value": 4,
+   "colors": [
+    "red"
+   ],
+   "effectIcon": "arrow",
+   "text": "",
+   "boost": {
+    "value": 3,
+    "colors": [
+     "red"
+    ],
+    "bonus": "(+{arrow})"
+   },
+   "image": "images/callous-lab/seekers/valora/solid-shot.webp",
+   "back": "images/callous-lab/seekers/valora-skill-back.webp"
+  },
+  {
+   "id": "callous-lab/valora/splatter-arrow",
+   "category": "skill",
+   "seeker": "valora",
+   "name": "Splatter Arrow",
+   "value": 4,
+   "colors": [
+    "green",
+    "red"
+   ],
+   "effectIcon": "arrow",
+   "text": "After this action, suffer 1{damage} for each time it was boosted.",
+   "boost": {
+    "value": 2,
+    "colors": [
+     "green",
+     "red"
+    ],
+    "bonus": "(+{arrow})"
+   },
+   "image": "images/callous-lab/seekers/valora/splatter-arrow.webp",
+   "back": "images/callous-lab/seekers/valora-skill-back.webp"
+  },
+  {
+   "id": "callous-lab/valora/standing-tall",
+   "category": "skill",
+   "seeker": "valora",
+   "name": "Standing Tall",
+   "value": 3,
+   "colors": [
+    "white"
+   ],
+   "effectIcon": null,
+   "text": "After this action, if it was not boosted, you may {lantern} or -1{exhaust}.",
+   "boost": {
+    "value": 3,
+    "colors": [
+     "white"
+    ],
+    "bonus": null
+   },
+   "image": "images/callous-lab/seekers/valora/standing-tall.webp",
+   "back": "images/callous-lab/seekers/valora-skill-back.webp"
+  },
+  {
+   "id": "callous-lab/valora/trailblazer",
+   "category": "skill",
+   "seeker": "valora",
+   "name": "Trailblazer",
+   "value": 4,
+   "colors": [
+    "red"
+   ],
+   "effectIcon": null,
+   "text": "-4 if attempting a challenge with progress on it.",
+   "boost": {
+    "value": 0,
+    "colors": [
+     "black"
+    ],
+    "bonus": null
+   },
+   "image": "images/callous-lab/seekers/valora/trailblazer.webp",
+   "back": "images/callous-lab/seekers/valora-skill-back.webp"
+  },
+  {
+   "id": "callous-lab/valora/valoras-bow",
+   "category": "skill",
+   "seeker": "valora",
+   "name": "Valora's Bow",
+   "value": 2,
+   "colors": [
+    "green"
+   ],
+   "effectIcon": null,
+   "text": "If this card is in your hand, add +1 to the value of any {arrow} you play as an action.",
+   "boost": {
+    "value": 2,
+    "colors": [
+     "green"
+    ],
+    "bonus": null
+   },
+   "image": "images/callous-lab/seekers/valora/valoras-bow.webp",
+   "back": "images/callous-lab/seekers/valora-skill-back.webp"
+  },
+  {
+   "id": "callous-lab/valora/well-traveled",
+   "category": "skill",
+   "seeker": "valora",
+   "name": "Well-Traveled",
+   "value": 2,
+   "colors": [
+    "white"
+   ],
+   "effectIcon": null,
+   "text": "If attempting an OBSTACLE, you may re-roll once for free.",
+   "boost": {
+    "value": 1,
+    "colors": [
+     "white"
+    ],
+    "bonus": null
+   },
+   "image": "images/callous-lab/seekers/valora/well-traveled.webp",
+   "back": "images/callous-lab/seekers/valora-skill-back.webp"
+  }
+ ],
+ "missing": [
+  "Well card back",
+  "Roland lantern back",
+  "Valora lantern back",
+  "Gauntlet front for 'Vulnerable (blue)'",
+  "Gauntlet front for '...but all things come to an end.'"
+ ]
+}
