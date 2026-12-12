@@ -26,7 +26,7 @@ Every card entry has `image` (front) and `back`.
   - "0001" (red) → Vulnerable: red
   - "0002" (green) → Vulnerable: green
   - "Immortality" (green) → "...but all things come to an end."
-  - (front not scanned yet) → Vulnerable: blue
+  - "0003" (blue) → Vulnerable: blue
 - **Exhausted cards** share one back.
 - **Seekers**: the character card back is alternate art, the lantern has its own back (uncharged side), and each Seeker's skills share a portrait back.
 
@@ -41,10 +41,6 @@ For example, Husk comes in three colors with 3 copies each, and Resonant Stone h
 
 A reward or penalty is `[amount, "icon"]`, `["special"]`, or `null` (shown as "-" on the card).
 Master penalties are written as `["dark", …]` because they only happen if you roll Darkness.
-
-## Still missing (Callous' Lab)
-
-- Front of the gauntlet card whose back is "Vulnerable: blue"
 
 ## Credits
 

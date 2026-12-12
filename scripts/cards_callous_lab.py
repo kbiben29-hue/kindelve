@@ -118,8 +118,10 @@ GAUNTLET = [
       text="This challenge cannot be completed. If you discard this challenge, flip it over.",
       image=f"{GB}/0002.webp", back=f"{GB}/vulnerable-green.webp",
       backText="Callous is now vulnerable to green actions."),
- dict(id=f"{BOX}/gauntlet/vulnerable-blue", category="gauntlet", name="(front not scanned yet)",
-      image=None, back=f"{GB}/vulnerable-blue.webp",
+ dict(id=f"{BOX}/gauntlet/0003", category="gauntlet", name="\"0003\"", code="MAS-KD3-0109", challengeType="Combat",
+      color="blue", difficulty=9, reward=SP, penalty=DIS(3),
+      text="When attempting this challenge, don't roll. If you complete or discard this challenge, flip it over.",
+      image=f"{GB}/0003.webp", back=f"{GB}/vulnerable-blue.webp",
       backText="Callous is now vulnerable to blue actions."),
  dict(id=f"{BOX}/gauntlet/immortality", category="gauntlet", name="Immortality", code="MAS-KD3-0110", challengeType="Combat",
       color="green", difficulty=10, reward=SP, penalty=DMG(1),
@@ -213,7 +215,7 @@ box = dict(box=BOX, name="Kinfire Delve: Callous' Lab", master="Callous",
            firstGameWell=["the-triplets","callous-cipher","inky-morass","planetarium"],
            well=WELL, masters=MASTERS, gauntlet=GAUNTLET, exhausted=EXHAUSTED,
            seekers=SEEKERS, skills=ROLAND + VALORA,
-           missing=["Gauntlet front for 'Vulnerable (blue)'"])
+           missing=[])
 root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 json.dump(box, open(f"{root}/data/{BOX}.json","w"), indent=1, ensure_ascii=False)
 flat = WELL + MASTERS + GAUNTLET + EXHAUSTED + SEEKERS + ROLAND + VALORA

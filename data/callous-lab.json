@@ -747,10 +747,22 @@
    "backText": "Callous is now vulnerable to green actions."
   },
   {
-   "id": "callous-lab/gauntlet/vulnerable-blue",
+   "id": "callous-lab/gauntlet/0003",
    "category": "gauntlet",
-   "name": "(front not scanned yet)",
-   "image": null,
+   "name": "\"0003\"",
+   "code": "MAS-KD3-0109",
+   "challengeType": "Combat",
+   "color": "blue",
+   "difficulty": 9,
+   "reward": [
+    "special"
+   ],
+   "penalty": [
+    3,
+    "discard"
+   ],
+   "text": "When attempting this challenge, don't roll. If you complete or discard this challenge, flip it over.",
+   "image": "images/callous-lab/gauntlet/0003.webp",
    "back": "images/callous-lab/gauntlet/vulnerable-blue.webp",
    "backText": "Callous is now vulnerable to blue actions."
   },
@@ -1654,7 +1666,5 @@
    "back": "images/callous-lab/seekers/valora-skill-back.webp"
   }
  ],
- "missing": [
-  "Gauntlet front for 'Vulnerable (blue)'"
- ]
+ "missing": []
 }
