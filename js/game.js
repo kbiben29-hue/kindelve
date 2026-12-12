@@ -115,7 +115,7 @@ const picked = new Set();
 function buildSetup() {
   const wrap = $('#seekerPick'); wrap.innerHTML = '';
   DATA.seekers.forEach(sk => {
-    const c = cardEl(sk.image, { alt: sk.name, onClick: () => {
+    const c = cardEl(sk.back, { alt: sk.name, onClick: () => {
       picked.has(sk.id) ? picked.delete(sk.id) : picked.add(sk.id);
       c.classList.toggle('sel', picked.has(sk.id));
       $('#startBtn').disabled = picked.size === 0;
@@ -783,20 +783,61 @@ async function useEyes(card, owner) {
   resolveAttempt();
 }
 
-function rollDice() {
+/* 3D dice: each die is a cube with its 6 face images. It tumbles, then lands on the rolled face. */
+const CUBE_SIDES = ['front', 'back', 'right', 'left', 'top', 'bottom'];
+const CUBE_LAND = [[0, 0], [0, 180], [0, -90], [0, 90], [-90, 0], [90, 0]];   // [rotX, rotY] that shows each side
+function animateDice(rolls, col) {
+  return new Promise(res => {
+    const stage = el('div', 'dicestage');
+    const row = el('div', 'dicestage-row');
+    stage.appendChild(row);
+    const cubes = rolls.map((r, n) => {
+      const wrap = el('div', 'die3d-wrap');
+      wrap.style.animationDelay = `${n * 60}ms`;
+      const cube = el('div', 'die3d');
+      r.faces.forEach((f, k) => { const side = el('div', 'face ' + CUBE_SIDES[k]); side.style.backgroundImage = `url(${f.image})`; cube.appendChild(side); });
+      // start at a random tumble
+      cube.style.transform = `rotateX(${Math.random() * 360}deg) rotateY(${Math.random() * 360}deg) rotateZ(${Math.random() * 360}deg)`;
+      wrap.appendChild(cube); row.appendChild(wrap);
+      return { wrap, cube, r };
+    });
+    document.body.appendChild(stage);
+    requestAnimationFrame(() => requestAnimationFrame(() => {
+      cubes.forEach(({ cube, r }, n) => {
+        const [x, y] = CUBE_LAND[r.idx];
+        const sx = 360 * (2 + Math.floor(Math.random() * 2)) * (Math.random() < .5 ? 1 : -1);
+        const sy = 360 * (2 + Math.floor(Math.random() * 2)) * (Math.random() < .5 ? 1 : -1);
+        cube.style.transitionDelay = `${n * 60}ms`;
+        cube.style.transform = `rotateX(${x + sx}deg) rotateY(${y + sy}deg) rotateZ(0deg)`;
+      });
+    }));
+    setTimeout(() => {
+      cubes.forEach(({ wrap, r }) => { const f = r.faces[r.idx]; if (f.matches ? f.matches.includes(col) : f.result === col) wrap.classList.add('hit'); });
+    }, 1350);
+    let done = false;
+    const finish = () => { if (done) return; done = true; stage.remove(); res(); };
+    stage.addEventListener('click', finish);
+    setTimeout(finish, 2100);
+  });
+}
+
+async function rollDice() {
   const a = S.attempt, col = challengeColor();
-  const faces = [];
-  for (let i = 0; i < DICE.dice.skill.count; i++) faces.push(rnd(DICE.dice.skill.faces));
-  faces.push(rnd(DICE.dice['light-dark'].faces));
-  a.dice = faces.map(f => ({ ...f, hit: f.matches ? f.matches.includes(col) : f.result === col }));
+  if (a.step === 'rolling') return;
+  const rolls = [];
+  for (let i = 0; i < DICE.dice.skill.count; i++) rolls.push({ faces: DICE.dice.skill.faces, idx: Math.floor(Math.random() * 6) });
+  rolls.push({ faces: DICE.dice['light-dark'].faces, idx: Math.floor(Math.random() * 6) });
   a.step = 'rolling';
+  render();
+  await animateDice(rolls, col);
+  a.dice = rolls.map(r => r.faces[r.idx]).map(f => ({ ...f, hit: f.matches ? f.matches.includes(col) : f.result === col }));
   render();
   setTimeout(async () => {
     await afterRoll();
     if (S.phase === 'over') return;
     if (!a.rerolled && actionName() === 'Well-Traveled' && chType(attemptCard()) === 'obstacle') { a.step = 'reroll'; render(); }
     else resolveAttempt();
-  }, 650);
+  }, 150);
 }
 /* Roll triggers: "...but all things come to an end." and Mental Parasite. */
 async function afterRoll() {
