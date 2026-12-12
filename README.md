@@ -45,3 +45,15 @@ Master penalties are written as `["dark", …]` because they only happen if you 
 ## Credits
 
 Kinfire Delve is by Incredible Dream Studios (design by Kevin Wilson). This repo is for personal use and isn't affiliated with them.
+
+## Browser game
+
+`index.html` (with `css/` and `js/game.js`) is a playable browser game built from this data.
+Play it on GitHub Pages (Settings → Pages → Deploy from branch `main`, folder `/ (root)`),
+or locally with `python3 -m http.server` in this folder and open http://localhost:8000.
+
+Done so far: setup (solo or two-handed, first-game Well, hard mode, quick game) and a full turn —
+optional/forced exhaust, pick a Well card, the three events, challenge attempts with action
+(skill or lantern), up to 2 boosts, dice, reward/penalty icons, refill and passing the turn.
+Not automated yet: skill, challenge and Exhausted card ability text, "special" rewards/penalties,
+Master ability, and the final gauntlet.

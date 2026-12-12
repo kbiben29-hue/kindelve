@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="theme-color" content="#120f1c">
+<title>Kinfire Delve</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="app">
+  <!-- Setup screen -->
+  <section id="setup" class="screen">
+    <h1>Kinfire Delve</h1>
+    <p class="sub">Callous' Lab</p>
+    <p class="hint">Tap one Seeker to play solo, or both for two-handed.</p>
+    <div id="seekerPick" class="seeker-pick"></div>
+    <div class="options">
+      <label><input type="checkbox" id="optFirst" checked> First game Well (The Triplets, Callous' Cipher, Inky Morass, Planetarium)</label>
+      <label><input type="checkbox" id="optHard"> Hard mode (start at 8 health)</label>
+      <label><input type="checkbox" id="optQuick"> Quick game (discard 13, take 2 damage and 1 exhaustion)</label>
+    </div>
+    <button id="startBtn" class="big" disabled>Begin the delve</button>
+  </section>
+
+  <!-- Game table -->
+  <section id="game" class="screen hidden">
+    <header id="topbar">
+      <div class="health"><img src="images/dice/health-d10.webp" alt=""><span id="healthVal">10</span></div>
+      <div id="turnLabel"></div>
+      <button id="menuBtn" class="small">Menu</button>
+    </header>
+    <div id="exhaustedRow"></div>
+    <div id="board">
+      <div class="cell pile" id="wellDeckPile"></div>
+      <div class="cell slot" data-slot="0"></div>
+      <div class="cell pile" id="wellDiscardPile"></div>
+      <div class="cell slot" data-slot="1"></div>
+      <div class="cell" id="masterCell"></div>
+      <div class="cell slot" data-slot="2"></div>
+      <div class="cell pile" id="exhaustedPile"></div>
+      <div class="cell slot" data-slot="3"></div>
+      <div class="cell" id="diceTray"></div>
+    </div>
+    <div id="prompt"><span id="promptText"></span><span id="promptBtns"></span></div>
+    <div id="seekerArea">
+      <div id="seekerInfo"></div>
+      <div id="hand" class="hand"></div>
+    </div>
+  </section>
+</div>
+
+<!-- Zoom / modal overlay -->
+<div id="overlay" class="hidden">
+  <div id="overlayInner"></div>
+</div>
+
+<script src="js/game.js"></script>
+</body>
+</html>
