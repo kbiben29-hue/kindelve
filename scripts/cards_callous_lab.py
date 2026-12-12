@@ -121,8 +121,10 @@ GAUNTLET = [
  dict(id=f"{BOX}/gauntlet/vulnerable-blue", category="gauntlet", name="(front not scanned yet)",
       image=None, back=f"{GB}/vulnerable-blue.webp",
       backText="Callous is now vulnerable to blue actions."),
- dict(id=f"{BOX}/gauntlet/but-all-things-come-to-an-end", category="gauntlet", name="(front not scanned yet)",
-      image=None, back=f"{GB}/but-all-things-come-to-an-end.webp",
+ dict(id=f"{BOX}/gauntlet/immortality", category="gauntlet", name="Immortality", code="MAS-KD3-0110", challengeType="Combat",
+      color="green", difficulty=10, reward=SP, penalty=DMG(1),
+      text="**You cannot complete Callous' challenge and win the game.** If you complete or discard this challenge, flip it over.",
+      image=f"{GB}/immortality.webp", back=f"{GB}/but-all-things-come-to-an-end.webp",
       backText="When rolling, if none of the 3 skill dice match the challenge's color, turn this card faceup."),
 ]
 
@@ -196,14 +198,14 @@ SEEKERS = [
       image=f"{S}/roland-character.webp", back=f"{S}/roland-character-back.webp",
       lantern=dict(name="Purity", title="Fire's Cleansing", code="ROL-KD3-0002", value=5, colors=["white"],
                    text="Before this action, discard as many cards as you wish. +1 per {fire} in your discard pile.",
-                   image=f"{S}/roland-lantern.webp", back=None),
+                   image=f"{S}/roland-lantern.webp", back=f"{S}/roland-lantern-back.webp"),
       skillBack=f"{S}/roland-skill-back.webp"),
  dict(id=f"{BOX}/valora", category="seeker", name="Valora Helmsman", title="Guardian From Afar", code="VAL-KD3-0021",
       effectIcon="arrow", text="For each {arrow} you play as an action or boost, you may add 1 progress to any challenge not currently being attempted.",
       image=f"{S}/valora-character.webp", back=f"{S}/valora-character-back.webp",
       lantern=dict(name="Snipe", title="Relentless Hunter", code="VAL-KD3-0022", value="X", colors=["white"],
                    text="Do not roll this turn. X is equal to any value from 0 to 7, your choice.",
-                   image=f"{S}/valora-lantern.webp", back=None),
+                   image=f"{S}/valora-lantern.webp", back=f"{S}/valora-lantern-back.webp"),
       skillBack=f"{S}/valora-skill-back.webp"),
 ]
 
@@ -211,13 +213,12 @@ box = dict(box=BOX, name="Kinfire Delve: Callous' Lab", master="Callous",
            firstGameWell=["the-triplets","callous-cipher","inky-morass","planetarium"],
            well=WELL, masters=MASTERS, gauntlet=GAUNTLET, exhausted=EXHAUSTED,
            seekers=SEEKERS, skills=ROLAND + VALORA,
-           missing=["Well card back", "Roland lantern back", "Valora lantern back",
-                    "Gauntlet front for 'Vulnerable (blue)'", "Gauntlet front for '...but all things come to an end.'"])
+           missing=["Gauntlet front for 'Vulnerable (blue)'"])
 root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 json.dump(box, open(f"{root}/data/{BOX}.json","w"), indent=1, ensure_ascii=False)
 flat = WELL + MASTERS + GAUNTLET + EXHAUSTED + SEEKERS + ROLAND + VALORA
 json.dump(flat, open(f"{root}/data/cards.json","w"), indent=1, ensure_ascii=False)
 # check every image path exists
-miss = [p for c in flat for p in [c.get("image"), c.get("back"), (c.get("lantern") or {}).get("image"), c.get("skillBack")]
-        if p and not p.endswith("_back.webp") and not os.path.exists(f"{root}/{p}")]
+miss = [p for c in flat for p in [c.get("image"), c.get("back"), (c.get("lantern") or {}).get("image"), (c.get("lantern") or {}).get("back"), c.get("skillBack")]
+        if p and not os.path.exists(f"{root}/{p}")]
 print(len(flat), "entries; missing image files:", miss)

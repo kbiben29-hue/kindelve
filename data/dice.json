@@ -1,0 +1,31 @@
+{
+ "rolled_each_attempt": ["skill", "skill", "skill", "light-dark"],
+ "dice": {
+  "skill": {
+   "count": 3,
+   "faces": [
+    {"result": "red",   "symbol": "triangle", "image": "images/dice/skill-red.webp"},
+    {"result": "red",   "symbol": "triangle", "image": "images/dice/skill-red.webp"},
+    {"result": "blue",  "symbol": "square",   "image": "images/dice/skill-blue.webp"},
+    {"result": "blue",  "symbol": "square",   "image": "images/dice/skill-blue.webp"},
+    {"result": "green", "symbol": "diamond",  "image": "images/dice/skill-green.webp"},
+    {"result": "green", "symbol": "diamond",  "image": "images/dice/skill-green.webp"}
+   ]
+  },
+  "light-dark": {
+   "count": 1,
+   "faces": [
+    {"result": "light", "matches": ["red", "green", "blue"], "image": "images/dice/light.webp"},
+    {"result": "light", "matches": ["red", "green", "blue"], "image": "images/dice/light.webp"},
+    {"result": "light", "matches": ["red", "green", "blue"], "image": "images/dice/light.webp"},
+    {"result": "dark",  "matches": [], "image": "images/dice/dark.webp"},
+    {"result": "dark",  "matches": [], "image": "images/dice/dark.webp"},
+    {"result": "dark",  "matches": [], "image": "images/dice/dark.webp"}
+   ]
+  },
+  "health": {"count": 1, "sides": 10, "note": "Not rolled. Tracks shared health (start 10, hard mode 8).", "image": "images/dice/health-d10.webp"}
+ },
+ "tokens": {
+  "progress": {"counts": {"1": 28, "3": 10}, "image": "images/dice/progress-token.webp", "note": "Only one token was photographed."}
+ }
+}

@@ -755,10 +755,22 @@
    "backText": "Callous is now vulnerable to blue actions."
   },
   {
-   "id": "callous-lab/gauntlet/but-all-things-come-to-an-end",
+   "id": "callous-lab/gauntlet/immortality",
    "category": "gauntlet",
-   "name": "(front not scanned yet)",
-   "image": null,
+   "name": "Immortality",
+   "code": "MAS-KD3-0110",
+   "challengeType": "Combat",
+   "color": "green",
+   "difficulty": 10,
+   "reward": [
+    "special"
+   ],
+   "penalty": [
+    1,
+    "damage"
+   ],
+   "text": "**You cannot complete Callous' challenge and win the game.** If you complete or discard this challenge, flip it over.",
+   "image": "images/callous-lab/gauntlet/immortality.webp",
    "back": "images/callous-lab/gauntlet/but-all-things-come-to-an-end.webp",
    "backText": "When rolling, if none of the 3 skill dice match the challenge's color, turn this card faceup."
   }
@@ -840,7 +852,7 @@
     ],
     "text": "Before this action, discard as many cards as you wish. +1 per {fire} in your discard pile.",
     "image": "images/callous-lab/seekers/roland-lantern.webp",
-    "back": null
+    "back": "images/callous-lab/seekers/roland-lantern-back.webp"
    },
    "skillBack": "images/callous-lab/seekers/roland-skill-back.webp"
   },
@@ -864,7 +876,7 @@
     ],
     "text": "Do not roll this turn. X is equal to any value from 0 to 7, your choice.",
     "image": "images/callous-lab/seekers/valora-lantern.webp",
-    "back": null
+    "back": "images/callous-lab/seekers/valora-lantern-back.webp"
    },
    "skillBack": "images/callous-lab/seekers/valora-skill-back.webp"
   }
@@ -1643,10 +1655,6 @@
   }
  ],
  "missing": [
-  "Well card back",
-  "Roland lantern back",
-  "Valora lantern back",
-  "Gauntlet front for 'Vulnerable (blue)'",
-  "Gauntlet front for '...but all things come to an end.'"
+  "Gauntlet front for 'Vulnerable (blue)'"
  ]
 }
