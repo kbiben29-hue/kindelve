@@ -9,7 +9,7 @@ Callous' Lab is done; Vainglory's Grotto and Scorn's Stockade can go in the same
 |---|---|
 | `data/callous-lab.json` | Callous' Lab sorted by type (Well, Masters, gauntlet, Exhausted, Seekers, skills) |
 | `data/cards.json` | Every card in one flat list |
-| `images/callous-lab/<type>/<card>.webp` | Card images: 750×1048, straightened, rounded corners (transparent) |
+| `images/callous-lab/<type>/<card>.webp` | Card images: 1500×2096 (upscaled and cleaned with `scripts/enhance_images.py`), straightened, rounded corners (transparent) |
 | `data/dice.json` | The dice: 3 skill dice (2 red triangles, 2 blue squares, 2 green diamonds each), the Light and Darkness die (3 Light, 3 Darkness), the d10 health tracker, progress tokens |
 | `images/dice/` | One image per die face, plus the health die and a progress token |
 | `rules/rules.md` | Rules reference for the game engine |
